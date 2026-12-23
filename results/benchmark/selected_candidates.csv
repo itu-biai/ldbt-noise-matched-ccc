@@ -1,0 +1,9 @@
+population,score,selected,benchmark_rank,benchmark_ccc_below_best
+mass,plain,unet_l1_softglcm_seed123,9,0.30960327813212096
+mass,nm_initial_s1_K8,image_gauss_0.75,2,0.04362080936167334
+mass,nm_adjusted_s1_K8,image_gauss_0.75,2,0.04362080936167334
+mass,nm_calibrated_s1_K8,image_gauss_0.75,2,0.04362080936167334
+background,plain,unet_l1_softglcm_seed123,9,0.22092569501813464
+background,nm_initial_s1_K8,unet_l1_seed123,7,0.11782304861326903
+background,nm_adjusted_s1_K8,image_gauss_0.75,1,0.0
+background,nm_calibrated_s1_K8,image_gauss_0.75,1,0.0

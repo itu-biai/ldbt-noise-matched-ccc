@@ -1,0 +1,9 @@
+{
+ "feature_window_upper_per_mm": 0.04879929684102535,
+ "application_window_upper_per_mm": 0.05960201099514961,
+ "unet_input_upper_per_mm": 0.05960201099514961,
+ "interior_margin_pixels": 15,
+ "draws": 8,
+ "bootstrap_resamples": 1000,
+ "bootstrap_seed": 42
+}

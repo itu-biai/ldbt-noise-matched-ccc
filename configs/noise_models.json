@@ -1,0 +1,91 @@
+{
+ "initial": {
+  "reconstructor": "TorchTomo OS-SART",
+  "sweeps": 10,
+  "subsets": 5,
+  "scale": [
+   1.2298068266805333,
+   -0.2583066537124504
+  ],
+  "mask": "valid detector pixels",
+  "calibration_phantoms": [
+   "110111",
+   "110162",
+   "110175",
+   "110310",
+   "310034",
+   "310045"
+  ],
+  "rng_tag": "w3-week2_white"
+ },
+ "adjusted": {
+  "reconstructor": "TorchTomo OS-SART",
+  "sweeps": 15,
+  "subsets": 5,
+  "scale": [
+   1.2298068266805333,
+   -0.2583066537124504
+  ],
+  "mask": "valid detector pixels",
+  "calibration_phantoms": [
+   "110111",
+   "110162",
+   "110175",
+   "110310",
+   "310034",
+   "310045"
+  ],
+  "radial_gain": [
+   0.9779243114064935,
+   0.9573097196383648,
+   0.9372276766848224,
+   0.9076860102327258,
+   0.8821078033945924,
+   0.869434212195504,
+   0.8657675747399816,
+   0.869510300480671,
+   0.883761757079361,
+   0.9024035222165686,
+   0.9284340139097413,
+   0.957185325691569,
+   0.9835925832173434,
+   1.014115435680737,
+   1.0748675677013269,
+   1.1340240772380363,
+   1.1983405866161372,
+   1.2418097717072445
+  ],
+  "rng_tag": "w3-matched",
+  "rng_tag_application": "w3e-matched"
+ },
+ "calibrated": {
+  "reconstructor": "ASTRA OS-SART",
+  "sweeps": 10,
+  "subsets": 5,
+  "scale": [
+   0.8048092453263589,
+   -0.07913952421237658
+  ],
+  "mask": "valid detector pixels inside the breast footprint",
+  "calibration_phantoms": [
+   "020100",
+   "110111",
+   "110162",
+   "110175",
+   "110304",
+   "110310",
+   "310034",
+   "310045"
+  ],
+  "excluded_views": {
+   "020100": [
+    5
+   ],
+   "110304": [
+    20
+   ]
+  },
+  "rng_tag": "w3g-astra",
+  "rng_tag_application": "w3i-astra"
+ }
+}

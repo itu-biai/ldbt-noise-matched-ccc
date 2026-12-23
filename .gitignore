@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+work/
+data/
+outputs/
+*.npy
+*.npz
+*.pt
+*.pth

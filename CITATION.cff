@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+title: Noise-matched CCC for low-dose digital breast tomosynthesis
+type: software
+version: 1.0.0
+license: CC-BY-NC-4.0
+repository-code: https://github.com/itu-biai/ldbt-noise-matched-ccc
+authors: &authors
+  - family-names: Kargi
+    given-names: Belinay
+  - family-names: Unal
+    given-names: Mehmet Ozan
+  - family-names: Ertas
+    given-names: Metin
+  - family-names: Yildirim
+    given-names: Isa
+preferred-citation:
+  type: unpublished
+  title: >-
+    Reference Noise Can Mislead Radiomic Model Selection in Low-Dose Digital Breast Tomosynthesis
+  year: 2027
+  authors: *authors
